@@ -48,7 +48,6 @@ class AutorControlador {
         $nombre = $registro["NOMBRE"];
         $apellido = $registro["APELLIDO"];
         $nacionalidad = $registro["NACIONALIDAD"];
-
         require __DIR__ . "/../vistas/autor.php";
     }
     public function eliminar() {
